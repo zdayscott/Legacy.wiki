@@ -1,0 +1,1 @@
+Weapons will be were the legacy aspect comes from. Each weapon will have a unique 
