@@ -1,0 +1,1 @@
+The player is controlled by the user.
