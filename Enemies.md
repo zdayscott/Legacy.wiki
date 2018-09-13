@@ -1,1 +1,1 @@
-This is the hub for the enemies of Legacy.
+Entities that spawn in a level to fight the user. 
