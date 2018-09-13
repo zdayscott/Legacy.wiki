@@ -1,1 +1,1 @@
-### h Entities that spawn in a level to fight the user. 
+Entities that spawn in a level to fight the user. 
