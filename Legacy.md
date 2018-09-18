@@ -12,7 +12,13 @@ The user controls a 2d player character that is able to interact with other char
 # 1.2 Environment
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot that will prove to be helpful along your journey.
 Each room will have the players and enemies travel in a grid based system. Each room will be randomly generated as the player navigates through the level. The rooms will be different than the last but will mainly include enemies, traps and sometimes loot. 
+
 # 1.3 Enemies
-Entities that spawn in a level to fight the user.
+Seek-and-Destroy
+    This enemy will relentlessly attack any player in its range. It should be only slightly slower than the player as to challenge the player but still leave an avenue for escape.
+
+Ranged Attacker
+    The ranged attacker will avoid the player while lobbing shots. The accuracy of these shots should be able to scale with the difficulty of the room. A dangerous foe and as such should be prioritized.
+
 # 1.4 Legacy Weapons
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique
