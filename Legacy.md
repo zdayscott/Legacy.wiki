@@ -1,4 +1,6 @@
 Welcome to the Legacy wiki!
+1.1 Gameplay
+
 # 1.0 What is Legacy?
 Legacy is a....
 # 1.1 Gameplay
