@@ -1,5 +1,6 @@
 Welcome to the Legacy wiki!
-
+# 1.0 What is Legacy?
+Legacy is a....
 # 1.1 Gameplay
 This is the hub for the gameplay elements of Legacy.
 # 1.2 Environment
