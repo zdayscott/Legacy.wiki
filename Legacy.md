@@ -1,5 +1,8 @@
 Welcome to the Legacy wiki!
 [1.1 Gameplay](#1.1)
+[1.2 Environment](#1.2)
+[1.3 Enemies](#1.3)
+[1.4 Legacy Weapons](#1.4)
 
 # 1.0 What is Legacy?
 Legacy is a....
