@@ -1,1 +1,0 @@
-This is the hub for the gameplay elements of Legacy.
