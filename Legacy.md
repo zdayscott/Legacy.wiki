@@ -1,8 +1,8 @@
 Welcome to the Legacy wiki!
-* [1.1 Gameplay](#1.1)
-* [1.2 Environment](#1.2)
-* [1.3 Enemies](#1.3)
-* [1.4 Legacy Weapons](#1.4)
+* [2 Gameplay](#2)
+* [3 Environment](#3)
+* [4 Enemies](#4)
+* [5 Legacy Weapons](#5)
 
 # 1) What is Legacy?
 Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up in coming player.
