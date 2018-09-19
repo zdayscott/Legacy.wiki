@@ -4,23 +4,23 @@ Welcome to the Legacy wiki!
 * [1.3 Enemies](#1.3)
 * [1.4 Legacy Weapons](#1.4)
 
-# 1.0 What is Legacy?
+# 1 What is Legacy?
 Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up in coming player.
 
-# 1.1 Gameplay
+# 2 Gameplay
 The user controls a 2d player character that is able to interact with other characters and world elements.
-# 1.2 Environment
+# 3 Environment
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot that will prove to be helpful along your journey.
 Each room will have the players and enemies travel in a grid based system. Each room will be randomly generated as the player navigates through the level. The rooms will be different than the last but will mainly include enemies, traps and sometimes loot. 
 
-# 1.3 Enemies
-## Seek-and-Destroy
+# 4 Enemies
+## 4.1 Seek-and-Destroy
 This enemy will relentlessly attack any player in its range. It should be only slightly slower than the player as 
 to challenge the player but still leave an avenue for escape.
 
-## Ranged Attacker
+## 4.2 Ranged Attacker
 The ranged attacker will avoid the player while lobbing shots. The accuracy of these shots should be able to scale 
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
 
-# 1.4 Legacy Weapons
+# 5 Legacy Weapons
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique story that is crafted from the players that have wielded it in the past. The Legacy system will be comprised of a block-chain system that will store the individual efforts that each player has put into the weapon. When a new weapon is added to the Legacy system a chain will be created for the weapon. When any player discards the weapon, their stats and story will be added as a block in the chain. The weapon will then be sent to another players game as loot. This new player will be able to upgrade the weapon beyond the max capabilities of their predecessor, thus allowing the loot of the game to grow and evolve with the player base. In this way Legacy seeks to create a lore that is influenced and expanded by the community.
