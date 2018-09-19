@@ -1,0 +1,2 @@
+For the time being we will be using the Unity Community Csharp Coding Guidelines for our coding standard.  
+Link to the wiki: [Unity CSharp Style Guide](http://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines)
