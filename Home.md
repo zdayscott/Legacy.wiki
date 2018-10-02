@@ -25,7 +25,7 @@ to challenge the player but still leave an avenue for escape.
 ## 4.2) Ranged Attacker
 The ranged attacker will avoid the player while lobbing shots. The accuracy of these shots should be able to scale 
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
-
+![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
 # 5) Legacy Weapons
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique story that is crafted from the players that have wielded it in the past. The Legacy system will be comprised of a block-chain system that will store the individual efforts that each player has put into the weapon. When a new weapon is added to the Legacy system a chain will be created for the weapon. When any player discards the weapon, their stats and story will be added as a block in the chain. The weapon will then be sent to another players game as loot. This new player will be able to upgrade the weapon beyond the max capabilities of their predecessor, thus allowing the loot of the game to grow and evolve with the player base. In this way Legacy seeks to create a lore that is influenced and expanded by the community.
 ![Legacy System Use Case Diagram](https://github.com/zdayscott/Legacy/blob/master/LegacySystem_usecase.png)
