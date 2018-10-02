@@ -10,7 +10,7 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 
 # 2) Gameplay
 The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, armor, and consumables which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
-![](https://cdn.discordapp.com/attachments/489208202962141195/496768003854041136/LegacyUML.png)
+![](https://cdn.discordapp.com/attachments/489208202962141195/496768723458457601/Gameplay.png)
 # 3) Environment
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot will prove to be helpful along your journey.
 Each room will have the players and enemies travel in a grid based system. Each room will be randomly generated as the player navigates through the level. The rooms will be different than the last but will mainly include enemies, traps and sometimes loot. 
