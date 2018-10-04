@@ -1,6 +1,6 @@
-Welcome to the Legacy wiki!
-[1) What is Legacy?](#1-what-is-legacy)
-[1.1)](##11)
+1. Welcome to the Legacy wiki!
+2.[1) What is Legacy?](#1-what-is-legacy)
+3.[1.1)](##11)
 [1.2)](##12)
 [1.3)](##13)
 [2) Gameplay](#2-gameplay)
