@@ -1,5 +1,6 @@
 Welcome to the Legacy wiki!
 * [1) What is Legacy?](#1-what-is-legacy)
+* [1.1)](##11)
 * [2) Gameplay](#2-gameplay)
 * [3) Environment](#3-environment)
 * [4) Enemies](#4-enemies)
