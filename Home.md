@@ -1,5 +1,5 @@
 # Welcome to the Legacy wiki!
-* \[1) What is Legacy?](#1-what-is-legacy)
+* [1) What is Legacy?](#1-what-is-legacy)
 * [1.1)](##11)
 * [1.2)](##12)
 * [1.3)](##13)
