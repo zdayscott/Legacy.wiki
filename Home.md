@@ -30,12 +30,18 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 * Software Development Platform: Github
 ## 1.3) 
 # 2) Gameplay
+## 2.1)
 The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, armor, and consumables which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
+## 2.2)
 ![](https://cdn.discordapp.com/attachments/489208202962141195/496768723458457601/Gameplay.png)
+## 2.3)
 # 3) Environment
+## 3.1)
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot will prove to be helpful along your journey.
 Each room will have the players and enemies travel in a grid based system. Each room will be randomly generated as the player navigates through the level. The rooms will be different than the last but will mainly include enemies, traps and sometimes loot. 
+## 3.2)
 ![Legacy System Use Case Diagram](https://cdn.discordapp.com/attachments/489208202962141195/496806572153110552/LevelDesignUML.png)
+## 3.3)
 
 # 4) Enemies
 ## 4.1) Seek-and-Destroy
@@ -47,5 +53,8 @@ The ranged attacker will avoid the player while lobbing shots. The accuracy of t
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
 ![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
 # 5) Legacy Weapons
+## 5.1)
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique story that is crafted from the players that have wielded it in the past. The Legacy system will be comprised of a block-chain system that will store the individual efforts that each player has put into the weapon. When a new weapon is added to the Legacy system a chain will be created for the weapon. When any player discards the weapon, their stats and story will be added as a block in the chain. The weapon will then be sent to another players game as loot. This new player will be able to upgrade the weapon beyond the max capabilities of their predecessor, thus allowing the loot of the game to grow and evolve with the player base. In this way Legacy seeks to create a lore that is influenced and expanded by the community.
+## 5.2)
 ![Legacy System Use Case Diagram](https://github.com/zdayscott/Legacy/blob/master/LegacySystem_usecase.png)
+## 5.3)
