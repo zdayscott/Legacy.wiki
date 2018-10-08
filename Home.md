@@ -1,7 +1,7 @@
 # Welcome to the Legacy wiki!
 * [1) What is Legacy?](#1-what-is-legacy)
-   * [1.1)](#11-description)
-   * [1.2)](#12-technology-stack)
+   * [1.1) Description](#11-description)
+   * [1.2) Technology Stack](#12-technology-stack)
    * [1.3)](#13)
 * [2) Gameplay](#2-gameplay)
    * [2.1)](#21)
