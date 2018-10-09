@@ -83,7 +83,7 @@ DESC: When a game is started, the client will attempt to connect to the server. 
 RAT: Core functionality of the legacy system. Finding the weapons and keeping the loot table fresh will be key to the gameplay experience.
 DEP: 5.3
 
-### 5.1.5 ) FRLS_5.5
+### FRLS_5.5)
 TITLE: Import weapon to Client Game
 DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
 RAT: This will act as the link between the client’s database and the server database
