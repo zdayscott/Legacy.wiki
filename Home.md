@@ -24,7 +24,6 @@
 ## 1.1) Description
 Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up and coming player.
 ## 1.2) Technology Stack
-### 1.2.1) Test
 * Game Development Platofrm: Unity
 * Language: C Sharp
 * IDE: Visual Studio
