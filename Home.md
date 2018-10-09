@@ -16,9 +16,9 @@
    * [4.2)](#42)
    * [4.3)](#43)
 * [5) Legacy Weapons](#5-legacy-weapons)
-   * [5.1) Overview](#51)
-   * [5.2) Use Case Diagram](#52)
-   * [5.3) Functional Requirements](#53)
+   * [5.1) Overview](#51-overview)
+   * [5.2) Use Case Diagram](#52-use-case-diagram)
+   * [5.3) Functional Requirements](#53-functional-requirements)
 
 # 1) What is Legacy?
 ## 1.1) Description
