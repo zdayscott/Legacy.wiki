@@ -28,7 +28,13 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 * Language: C Sharp
 * IDE: Visual Studio
 * Software Development Platform: Github
-## 1.3) 
+## 1.3) Milestones
+| Due Date      |   Milestone   |  Status  |
+| ------------- | ------------- | -------- |
+| 10/11  | Pre Production Documentation | In Progress |
+| 10/23  | Core Function Prototypes     | Queued      |
+| 11/6   | Minimal Viable Product       |             |
+
 # 2) Gameplay
 ## 2.1)
 The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, armor, and consumables which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
