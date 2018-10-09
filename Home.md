@@ -61,8 +61,11 @@ Weapons will be were the legacy aspect comes from. Each weapon will have a uniqu
 
 ### FRLS_5.1)
 TITLE: Write Weapon to Json File
+
 DESC: To save the weapon it must be converted to a Json format
+
 RAT: For transport to the Legacy Server
+
 DEP: None
 
 ### FRLS_5.2)
