@@ -16,9 +16,9 @@
    * [4.2)](#42)
    * [4.3)](#43)
 * [5) Legacy Weapons](#5-legacy-weapons)
-   * [5.1)](#51)
-   * [5.2)](#52)
-   * [5.3)](#53)
+   * [5.1) Overview](#51)
+   * [5.2) Use Case Diagram](#52)
+   * [5.3) Functional Requirements](#53)
 
 # 1) What is Legacy?
 ## 1.1) Description
@@ -53,8 +53,38 @@ The ranged attacker will avoid the player while lobbing shots. The accuracy of t
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
 ![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
 # 5) Legacy Weapons
-## 5.1)
+## 5.1) Overview
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique story that is crafted from the players that have wielded it in the past. The Legacy system will be comprised of a block-chain system that will store the individual efforts that each player has put into the weapon. When a new weapon is added to the Legacy system a chain will be created for the weapon. When any player discards the weapon, their stats and story will be added as a block in the chain. The weapon will then be sent to another players game as loot. This new player will be able to upgrade the weapon beyond the max capabilities of their predecessor, thus allowing the loot of the game to grow and evolve with the player base. In this way Legacy seeks to create a lore that is influenced and expanded by the community.
-## 5.2)
+## 5.2) Use Case Diagram
 ![Legacy System Use Case Diagram](https://github.com/zdayscott/Legacy/blob/master/LegacySystem_usecase.png)
-## 5.3)
+## 5.3) Functional Requirements:
+
+### FRLS_5.1
+TITLE: Write Weapon to Json File
+DESC: To save the weapon it must be converted to a Json format
+RAT: For transport to the Legacy Server
+DEP: None
+
+### FRLS_5.2
+TITLE: Register New Weapon
+DESC: When a new weapon is sent to be added to the Legacy system it must be registered within the system and assigned a blockchain
+RAT: For serialization of the weapons and initialization of the Chain
+DEP: 5.1
+
+### FRLS_5.3
+TITLE: Store Weapon in Server
+DESC: The current stats of the weapon must be saved and stored on the server. This process will also grade the weapon to weight its loot chance.
+RAT: When a Weapon is not being utilized by a game, it must be stored in a offsite server.
+DEP: 5.2
+
+### FRLS_5.4
+TITLE: Find Weapon
+DESC: When a game is started, the client will attempt to connect to the server. If successful the client will compare its loot table with the server’s current stored weapons and if there is a new weapon that is not on the current client loot table, the new weapon will replace a new weapon. If there are any stored player weapons they will be stored on the server during this task.
+RAT: Core functionality of the legacy system. Finding the weapons and keeping the loot table fresh will be key to the gameplay experience.
+DEP: 5.3
+
+### FRLS_5.5
+TITLE: Import weapon to Client Game
+DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
+RAT: This will act as the link between the client’s database and the server database
+DEP: 5.2, 5.3, 5.4
