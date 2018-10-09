@@ -88,3 +88,5 @@ TITLE: Import weapon to Client Game
 DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
 RAT: This will act as the link between the client’s database and the server database
 DEP: 5.2, 5.3, 5.4
+
+### ) 5.1
