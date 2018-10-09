@@ -22,7 +22,6 @@
 
 # 1) What is Legacy?
 ## 1.1) Description
-### 1.1.1) test
 Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up and coming player.
 ## 1.2) Technology Stack
 * Game Development Platofrm: Unity
@@ -84,7 +83,7 @@ DESC: When a game is started, the client will attempt to connect to the server. 
 RAT: Core functionality of the legacy system. Finding the weapons and keeping the loot table fresh will be key to the gameplay experience.
 DEP: 5.3
 
-### FRLS_5.5)
+### 5.1.5 ) FRLS_5.5
 TITLE: Import weapon to Client Game
 DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
 RAT: This will act as the link between the client’s database and the server database
