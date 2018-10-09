@@ -70,24 +70,36 @@ DEP: None
 
 ### FRLS_5.2)
 TITLE: Register New Weapon
+
 DESC: When a new weapon is sent to be added to the Legacy system it must be registered within the system and assigned a blockchain
+
 RAT: For serialization of the weapons and initialization of the Chain
+
 DEP: 5.1
 
 ### FRLS_5.3)
 TITLE: Store Weapon in Server
+
 DESC: The current stats of the weapon must be saved and stored on the server. This process will also grade the weapon to weight its loot chance.
+
 RAT: When a Weapon is not being utilized by a game, it must be stored in a offsite server.
+
 DEP: 5.2
 
 ### FRLS_5.4)
 TITLE: Find Weapon
+
 DESC: When a game is started, the client will attempt to connect to the server. If successful the client will compare its loot table with the server’s current stored weapons and if there is a new weapon that is not on the current client loot table, the new weapon will replace a new weapon. If there are any stored player weapons they will be stored on the server during this task.
+
 RAT: Core functionality of the legacy system. Finding the weapons and keeping the loot table fresh will be key to the gameplay experience.
+
 DEP: 5.3
 
 ### FRLS_5.5)
 TITLE: Import weapon to Client Game
+
 DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
+
 RAT: This will act as the link between the client’s database and the server database
+
 DEP: 5.2, 5.3, 5.4
