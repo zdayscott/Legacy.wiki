@@ -2,7 +2,7 @@
 * [1) What is Legacy?](#1-what-is-legacy)
    * [1.1) Description](#11-description)
    * [1.2) Technology Stack](#12-technology-stack)
-   * [1.3)](#13)
+   * [1.3) Milestones](#13-milestones)
 * [2) Gameplay](#2-gameplay)
    * [2.1)](#21)
    * [2.2)](#22)
