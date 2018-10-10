@@ -19,6 +19,8 @@
    * [5.1) Overview](#51-overview)
    * [5.2) Use Case Diagram](#52-use-case-diagram)
    * [5.3) Functional Requirements](#53-functional-requirements)
+* [6) User Interface](#6-user-interface)
+   * [6.1) Functional Requirements](#61-functional-requirements)
 
 # 1) What is Legacy?
 ## 1.1) Description
