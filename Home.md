@@ -20,7 +20,7 @@
    * [5.2) Use Case Diagram](#52-use-case-diagram)
    * [5.3) Functional Requirements](#53-functional-requirements)
 * [6) User Interface](#6-user-interface)
-   * [6.1) Functional Requirements](#61-functional-requirements)
+   * [6.3) Functional Requirements](#61-functional-requirements)
 
 # 1) What is Legacy?
 ## 1.1) Description
@@ -111,3 +111,69 @@ DESC: If a new weapon is found within the server the weapon will be imported to 
 RAT: This will act as the link between the client’s database and the server database
 
 DEP: 5.2, 5.3, 5.4
+
+# 6) User Interface
+## 6.3) Functional Requirements
+### FRUI_6.1
+TITLE: Menu
+
+DESC: The main menu
+
+RAT: This will be where various game options are located
+
+DEP: None
+
+### FRUI_6.2
+TITLE: Map
+
+DESC: Map of the level
+
+RAT: This will be where the map is contained
+
+DEP: 6.1
+
+### FRUI_6.3
+TITLE: Character
+
+DESC: Character stats and weapon will be visible here
+
+RAT: This will be where the character stats and weapon are contained
+
+DEP: 6.1
+
+### FRUI_6.4
+TITLE: Escape
+
+DESC: Saves and then exits the game
+
+RAT: Allows the player to safely leave game
+
+DEP: 6.1
+
+### FRUI_6.5
+TITLE: Action Bar
+
+DESC: Where a players abilities are located
+
+RAT: Allows the  player to use abilities
+
+DEP: None
+
+### FRUI_6.6
+TITLE: Health Bar
+
+DESC: Where a players health bar is located
+
+RAT: Allows the player to see their current health
+
+DEP: None
+
+### FRUI_6.7
+TITLE: Minimap
+
+DESC: Where the minimap is located
+
+RAT: Allows the player to see a smaller version of the map
+
+DEP: None
+
