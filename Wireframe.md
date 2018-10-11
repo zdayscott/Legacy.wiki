@@ -1,5 +1,6 @@
 # Wireframe
 This is a basic wireframe flowchart for opening the game and navigating the base UI.
+
 ![Desktop](https://cdn.discordapp.com/attachments/500040709621940224/500041346552430592/Desktop.png)
 ![Login](https://cdn.discordapp.com/attachments/500040709621940224/500041344040042507/LogInWndw.png)
 ![Account Creation](https://cdn.discordapp.com/attachments/500040709621940224/500041333465939968/AccntCreationWndw.png)
