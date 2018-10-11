@@ -73,7 +73,7 @@ DESC: This room will primarily be the filler rooms of the level. Each room will 
 
 RAT: In order for the player to enhance their skills either through weapon levels or physical player enhancements.
 
-DEP: FREEnv_3.1
+DEP: FREnv_3.1
 
 # 4) Enemies
 ## 4.1) Seek-and-Destroy
