@@ -48,7 +48,7 @@ Each room will have the players and enemies travel in a grid based system. Each 
 ## 3.2) Use Case Diagram
 ![Legacy System Use Case Diagram](https://cdn.discordapp.com/attachments/489208202962141195/496806572153110552/LevelDesignUML.png)
 ## 3.3) Functional Requirements
-### 3.1.1) FREnv_3.1
+### FREnv_3.1)
 TITLE: Spawn Room
 
 DESC: This room will be where the player spawns when entering each level. This room in relation to the others will be in the center of the level while various other rooms will randomly spawn around it.
@@ -57,7 +57,7 @@ RAT: In order for the player to spawn into the game
 
 DEP: None
 
-### 3.1.2) FREnv_3.2
+### FREnv_3.2)
 TITLE: Boss Room
 
 DESC: This room will house an Elite Boss Enemy Type where the player will have to defeat in order to obtain specialized loot and access to the next level. This room’s position in relation to other rooms will be primarily towards the edge of the level where no other rooms besides the room that access the boss room are connected.
@@ -66,7 +66,7 @@ RAT: In order for the player to proceed to the next level.
 
 DEP: FREnv_3.1
 
-### 3.1.3) FREnv_3.3
+### FREnv_3.3)
 TITLE: Random Room
 
 DESC: This room will primarily be the filler rooms of the level. Each room will have a random probability of spawning up to 3 adjacent rooms around it. Each room will vary in environment from enemy spawns to special loot probability. The player will have to traverse through these rooms in order to access the boss room and to proceed to the next level.
