@@ -6,6 +6,7 @@
 * [2) Gameplay](#2-gameplay)
    * [2.1) Description](#21-description)
    * [2.2) Use Case Diagram](#22-use-case-diagram)
+   * [2.3) Wireframe](https://github.com/zdayscott/Legacy/wiki/Wireframe)
 * [3) Environment](#3-environment)
    * [3.1) Description](#31-description)
    * [3.2) Use Case Diagram](#32-use-case-diagram)
