@@ -1,6 +1,6 @@
 # Welcome to the Legacy wiki!
 * [1) What is Legacy?](#1-what-is-legacy)
-   * [1.1) Description](#11-description)
+   * [1.1) Overview](#11-overview)
    * [1.2) Technology Stack](#12-technology-stack)
    * [1.3) Milestones](#13-milestones)
 * [2) Gameplay](#2-gameplay)
@@ -22,7 +22,7 @@
    * [6.3) Functional Requirements](#61-functional-requirements)
 
 # 1) What is Legacy?
-## 1.1) Description
+## 1.1) Overview
 Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up and coming player.
 ## 1.2) Technology Stack
 * Game Development Platofrm: Unity
