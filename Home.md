@@ -13,6 +13,7 @@
 * [4) Enemies](#4-enemies)
    * [4.1) Seek and Destroy](#41-seek-and-destroy)
    * [4.2) Ranged Attacker](#42-ranged-attacker)
+   * [4.3) Functional Requirements](#43-functional-requirements)
 * [5) Legacy Weapons](#5-legacy-weapons)
    * [5.1) Overview](#51-overview)
    * [5.2) Use Case Diagram](#52-use-case-diagram)
@@ -56,6 +57,44 @@ to challenge the player but still leave an avenue for escape.
 The ranged attacker will avoid the player while lobbing shots. The accuracy of these shots should be able to scale 
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
 ![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
+## 4.3) Functional Requirements:
+
+### FREIA_4.1)
+TITLE: Find Target
+
+DESC: Quickly search area to find if player is within range.
+
+RAT: If player is in range then attack otherwise stay idle
+
+DEP: None
+
+### FREIA_4.2)
+TITLE: Pathfind to Target
+
+DESC: Find the optimal path to from the object's current location to the target destination.
+
+RAT: If the object needs to move, it needs to do so in the most appropriate manner.
+
+DEP: 4.1
+
+### FREIA_4.3)
+TITLE: Attack
+
+DESC: If target is within range, perform attack action.
+
+RAT: Once the target is in range the attack may be attempted 
+
+DEP: 4.1
+
+### FREIA_4.4)
+TITLE: Take Damage
+
+DESC: If object is damaged by another object, update current health to reflect. If current health is less than 0 destroy the object.
+
+RAT: The object must react appropriately to incoming damage.
+
+DEP: None
+
 # 5) Legacy Weapons
 ## 5.1) Overview
 Weapons will be were the legacy aspect comes from. Each weapon will have a unique story that is crafted from the players that have wielded it in the past. The Legacy system will be comprised of a block-chain system that will store the individual efforts that each player has put into the weapon. When a new weapon is added to the Legacy system a chain will be created for the weapon. When any player discards the weapon, their stats and story will be added as a block in the chain. The weapon will then be sent to another players game as loot. This new player will be able to upgrade the weapon beyond the max capabilities of their predecessor, thus allowing the loot of the game to grow and evolve with the player base. In this way Legacy seeks to create a lore that is influenced and expanded by the community.
