@@ -48,7 +48,7 @@ Each room will have the players and enemies travel in a grid based system. Each 
 ## 3.2) Use Case Diagram
 ![Legacy System Use Case Diagram](https://cdn.discordapp.com/attachments/489208202962141195/496806572153110552/LevelDesignUML.png)
 ## 3.3) Functional Requirements
-### FREnv_3.1)
+### FR_Env_3.1)
 TITLE: Spawn Room
 
 DESC: This room will be where the player spawns when entering each level. This room in relation to the others will be in the center of the level while various other rooms will randomly spawn around it.
@@ -57,23 +57,23 @@ RAT: In order for the player to spawn into the game
 
 DEP: None
 
-### FREnv_3.2)
+### FR_Env_3.2)
 TITLE: Boss Room
 
 DESC: This room will house an Elite Boss Enemy Type where the player will have to defeat in order to obtain specialized loot and access to the next level. This room’s position in relation to other rooms will be primarily towards the edge of the level where no other rooms besides the room that access the boss room are connected.
 
 RAT: In order for the player to proceed to the next level.
 
-DEP: FREnv_3.1
+DEP: FR_Env_3.1
 
-### FREnv_3.3)
+### FR_Env_3.3)
 TITLE: Random Room
 
 DESC: This room will primarily be the filler rooms of the level. Each room will have a random probability of spawning up to 3 adjacent rooms around it. Each room will vary in environment from enemy spawns to special loot probability. The player will have to traverse through these rooms in order to access the boss room and to proceed to the next level.
 
 RAT: In order for the player to enhance their skills either through weapon levels or physical player enhancements.
 
-DEP: FREnv_3.1
+DEP: FR_Env_3.1
 
 # 4) Enemies
 ## 4.1) Seek-and-Destroy
@@ -86,7 +86,7 @@ with the difficulty of the room. A dangerous foe and as such should be prioritiz
 ![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
 ## 4.3) Functional Requirements:
 
-### FREIA_4.1)
+### FR_EIA_4.1)
 TITLE: Find Target
 
 DESC: Quickly search area to find if player is within range.
@@ -95,7 +95,7 @@ RAT: If player is in range then attack otherwise stay idle
 
 DEP: None
 
-### FREIA_4.2)
+### FR_EIA_4.2)
 TITLE: Pathfind to Target
 
 DESC: Find the optimal path to from the object's current location to the target destination.
@@ -104,7 +104,7 @@ RAT: If the object needs to move, it needs to do so in the most appropriate mann
 
 DEP: 4.1
 
-### FREIA_4.3)
+### FR_EIA_4.3)
 TITLE: Attack
 
 DESC: If target is within range, perform attack action.
@@ -113,7 +113,7 @@ RAT: Once the target is in range the attack may be attempted
 
 DEP: 4.1
 
-### FREIA_4.4)
+### FR_EIA_4.4)
 TITLE: Take Damage
 
 DESC: If object is damaged by another object, update current health to reflect. If current health is less than 0 destroy the object.
@@ -129,7 +129,7 @@ Weapons will be were the legacy aspect comes from. Each weapon will have a uniqu
 ![Legacy System Use Case Diagram](https://github.com/zdayscott/Legacy/blob/master/LegacySystem_usecase.png)
 ## 5.3) Functional Requirements:
 
-### FRLS_5.1)
+### FR_LS_5.1)
 TITLE: Write Weapon to Json File
 
 DESC: To save the weapon it must be converted to a Json format
@@ -138,7 +138,7 @@ RAT: For transport to the Legacy Server
 
 DEP: None
 
-### FRLS_5.2)
+### FR_LS_5.2)
 TITLE: Register New Weapon
 
 DESC: When a new weapon is sent to be added to the Legacy system it must be registered within the system and assigned a blockchain
@@ -147,7 +147,7 @@ RAT: For serialization of the weapons and initialization of the Chain
 
 DEP: 5.1
 
-### FRLS_5.3)
+### FR_LS_5.3)
 TITLE: Store Weapon in Server
 
 DESC: The current stats of the weapon must be saved and stored on the server. This process will also grade the weapon to weight its loot chance.
@@ -156,7 +156,7 @@ RAT: When a Weapon is not being utilized by a game, it must be stored in a offsi
 
 DEP: 5.2
 
-### FRLS_5.4)
+### FR_LS_5.4)
 TITLE: Find Weapon
 
 DESC: When a game is started, the client will attempt to connect to the server. If successful the client will compare its loot table with the server’s current stored weapons and if there is a new weapon that is not on the current client loot table, the new weapon will replace a new weapon. If there are any stored player weapons they will be stored on the server during this task.
@@ -165,7 +165,7 @@ RAT: Core functionality of the legacy system. Finding the weapons and keeping th
 
 DEP: 5.3
 
-### FRLS_5.5)
+### FR_LS_5.5)
 TITLE: Import weapon to Client Game
 
 DESC: If a new weapon is found within the server the weapon will be imported to the clients loot table. This will usually require a weapon from the current client loot table to be exported to the server.
@@ -176,7 +176,7 @@ DEP: 5.2, 5.3, 5.4
 
 # 6) User Interface
 ## 6.3) Functional Requirements
-### FRUI_6.1
+### FR_UI_6.1
 TITLE: Menu
 
 DESC: The main menu
@@ -185,7 +185,7 @@ RAT: This will be where various game options are located
 
 DEP: None
 
-### FRUI_6.2
+### FR_UI_6.2
 TITLE: Map
 
 DESC: Map of the level
@@ -194,7 +194,7 @@ RAT: This will be where the map is contained
 
 DEP: 6.1
 
-### FRUI_6.3
+### FR_UI_6.3
 TITLE: Character
 
 DESC: Character stats and weapon will be visible here
@@ -203,7 +203,7 @@ RAT: This will be where the character stats and weapon are contained
 
 DEP: 6.1
 
-### FRUI_6.4
+### FR_UI_6.4
 TITLE: Escape
 
 DESC: Saves and then exits the game
@@ -212,7 +212,7 @@ RAT: Allows the player to safely leave game
 
 DEP: 6.1
 
-### FRUI_6.5
+### FR_UI_6.5
 TITLE: Action Bar
 
 DESC: Where a players abilities are located
@@ -221,7 +221,7 @@ RAT: Allows the  player to use abilities
 
 DEP: None
 
-### FRUI_6.6
+### FR_UI_6.6
 TITLE: Health Bar
 
 DESC: Where a players health bar is located
@@ -230,7 +230,7 @@ RAT: Allows the player to see their current health
 
 DEP: None
 
-### FRUI_6.7
+### FR_UI_6.7
 TITLE: Minimap
 
 DESC: Where the minimap is located
