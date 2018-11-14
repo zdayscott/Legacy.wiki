@@ -33,9 +33,10 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 ## 1.3) Milestones
 | Due Date      |   Milestone   |  Status  |
 | ------------- | ------------- | -------- |
-| 10/11  | Pre Production Documentation | In Progress |
-| 10/23  | Core Function Prototypes     | Queued      |
-| 11/6   | Minimal Viable Product       |             |
+| 10/11  | Pre Production Documentation | Completed |
+| 10/23  | Core Function Prototypes     | Completed |
+| 11/6   | Minimal Viable Product       | In progress |
+| 11/29  | Alpha                        | Queued |
 
 # 2) Gameplay
 ## 2.1) Description
