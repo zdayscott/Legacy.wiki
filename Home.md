@@ -38,6 +38,9 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 | 11/6   | Minimal Viable Product       | Completed |
 | 11/29  | Alpha                        | In Progress |
 
+## 1.4) Non-Functional Requirements
+
+
 # 2) Gameplay
 ## 2.1) Description
 The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, armor, and consumables which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
