@@ -43,7 +43,7 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 
 # 2) Gameplay
 ## 2.1) Description
-The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, armor, and consumables which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
+The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, and armor which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
 ## 2.2) Sequence Diagram
 ![](https://github.com/zdayscott/Legacy/blob/Feature_1.1.1/GameplayDiagram.png)
 # 3) Environment
