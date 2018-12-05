@@ -5,7 +5,7 @@
    * [1.3) Milestones](#13-milestones)
 * [2) Gameplay](#2-gameplay)
    * [2.1) Description](#21-description)
-   * [2.2) Use Case Diagram](#22-use-case-diagram)
+   * [2.2) Sequence Diagram](#22-sequence-diagram)
    * [2.3) Wireframe](https://github.com/zdayscott/Legacy/wiki/Wireframe)
 * [3) Environment](#3-environment)
    * [3.1) Description](#31-description)
@@ -24,7 +24,7 @@
 
 # 1) What is Legacy?
 ## 1.1) Overview
-Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade and personalize their weapons to add their own personal flair to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system to pass it on to a new up and coming player.
+Legacy is a 2d action rogue-like dungeon crawling game, where players battle through randomly generated rooms to find new weapons and loot to help them in their quests. Players will upgrade their weapons to add to the legacy of the weapon. Upon death the players weapon will be taken and stored in our legacy system.
 ## 1.2) Technology Stack
 * Game Development Platform: Unity (Version 2018.2.14f1)
 * Languages: C Sharp and Python 3.6 and PythonAnywhere and Flask
@@ -88,7 +88,7 @@ to challenge the player but still leave an avenue for escape.
 ## 4.2) Ranged Attacker
 The ranged attacker will avoid the player while lobbing shots. The accuracy of these shots should be able to scale 
 with the difficulty of the room. A dangerous foe and as such should be prioritized.
-![](https://media.discordapp.net/attachments/489208202962141195/496807357452648448/Enemy_UseCase.png?width=854&height=670)
+
 ## 4.3) Functional Requirements:
 
 ### FR_EIA_4.1)
@@ -182,7 +182,7 @@ DEP: 5.2, 5.3, 5.4
 # 6) User Interface
 ## 6.1) Functional Requirements
 ### FR_UI_6.1
-TITLE: Menu
+TITLE: Menu Button
 
 DESC: The main menu
 
@@ -191,7 +191,7 @@ RAT: This will be where various game options are located
 DEP: None
 
 ### FR_UI_6.2
-TITLE: Map
+TITLE: Map Frame
 
 DESC: Map of the level
 
@@ -200,29 +200,29 @@ RAT: This will be where the map is contained
 DEP: 6.1
 
 ### FR_UI_6.3
-TITLE: Character
+TITLE: Character Frame
 
-DESC: Character stats and weapon will be visible here
+DESC: Character stats, weapon, and inventory will be visible here
 
-RAT: This will be where the character stats and weapon are contained
+RAT: This will be where the character stats, weapon, and inventory are contained
 
 DEP: 6.1
 
 ### FR_UI_6.4
-TITLE: Escape
+TITLE: Escape Button
 
-DESC: Saves and then exits the game
+DESC: Exits the game
 
-RAT: Allows the player to safely leave game
+RAT: Allows the player to leave game
 
 DEP: 6.1
 
 ### FR_UI_6.5
-TITLE: Action Bar
+TITLE: Experience Bar
 
-DESC: Where a players abilities are located
+DESC: Where a players experience is located
 
-RAT: Allows the  player to use abilities
+RAT: Allows the player to see their experience
 
 DEP: None
 
