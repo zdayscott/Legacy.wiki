@@ -21,6 +21,8 @@
    * [5.3) Functional Requirements](#53-functional-requirements)
 * [6) User Interface](#6-user-interface)
    * [6.1) Functional Requirements](#61-functional-requirements)
+* [6) Nonfunctional Requirements](#7-nonfunctional-requirements)
+ 
 
 # 1) What is Legacy?
 ## 1.1) Overview
@@ -243,4 +245,35 @@ DESC: Where the minimap is located
 RAT: Allows the player to see a smaller version of the map
 
 DEP: None
+
+# 7) Nonfunctional Requirements
+### NFR 7.1
+TITLE: Minimum Framerate
+
+DESC: Minimum playable frame rate of 15
+
+RAT: If the game has too low a framerate the player will not be able to play
+
+DEP: None
+
+### NFR 7.2
+TITLE: Usability
+
+DESC: The game must be easy to understand and the player must be able to differentiate between different enemy types and the boss
+
+RAT: If the player does not know what is going on they will not be able to enjoy the game
+
+DEP: None
+
+### NFR 7.3
+TITLE: Response Time
+
+DESC: The game must be able to respond in .5 seconds
+
+RAT: If it takes to long for an action to occur the player will get bored
+
+DEP: None
+
+
+
 
