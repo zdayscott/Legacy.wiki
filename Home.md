@@ -65,20 +65,29 @@ RAT: In order for the player to spawn into the game
 DEP: None
 
 ### FR_Env_3.2)
-TITLE: Boss Room
-
-DESC: This room will house an Elite Boss Enemy Type where the player will have to defeat in order to obtain specialized loot and access to the next level. This room’s position in relation to other rooms will be primarily towards the edge of the level where no other rooms besides the room that access the boss room are connected.
-
-RAT: In order for the player to proceed to the next level.
-
-DEP: FR_Env_3.1
-
-### FR_Env_3.3)
 TITLE: Random Room
 
 DESC: This room will primarily be the filler rooms of the level. Each room will have a random probability of spawning up to 3 adjacent rooms around it. Each room will vary in environment from enemy spawns to special loot probability. The player will have to traverse through these rooms in order to access the boss room and to proceed to the next level.
 
 RAT: In order for the player to enhance their skills either through weapon levels or physical player enhancements.
+
+DEP: FR_Env_3.1
+
+### FR_Env_3.3)
+TITLE: Spawn Room and Random Room should be able to spawn a set of random rooms
+
+DESC: The spawn room should be able to spawn random rooms so that random rooms could be able to spawn other sets of random rooms, this is so that the player would be able to generate experience and obtain loot and equipment as they progress through a level.
+
+RAT: In order for the player to obtain experience and equipment.
+
+DEP: FR_Env_3.1 - FR_Env_3.2
+
+### FR_Env_3.4)
+TITLE: Boss Room
+
+DESC: This room will house an Elite Boss Enemy Type where the player will have to defeat in order to obtain specialized loot and access to the next level. This room’s position in relation to other rooms will be primarily towards the edge of the level where no other rooms besides the room that access the boss room are connected.
+
+RAT: In order for the player to proceed to the next level.
 
 DEP: FR_Env_3.1
 
