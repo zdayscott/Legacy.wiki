@@ -5,7 +5,7 @@
    * [1.3) Milestones](#13-milestones)
 * [2) Gameplay](#2-gameplay)
    * [2.1) Description](#21-description)
-   * [2.2) Sequence Diagram](#22-sequence-diagram)
+   * [2.2) Flow Diagram](#22-sequence-diagram)
    * [2.3) Wireframe](https://github.com/zdayscott/Legacy/wiki/Wireframe)
 * [3) Environment](#3-environment)
    * [3.1) Description](#31-description)
