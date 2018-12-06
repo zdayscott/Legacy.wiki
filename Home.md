@@ -21,7 +21,7 @@
    * [5.3) Functional Requirements](#53-functional-requirements)
 * [6) User Interface](#6-user-interface)
    * [6.1) Functional Requirements](#61-functional-requirements)
-* [6) Nonfunctional Requirements](#7-nonfunctional-requirements)
+* [7) Nonfunctional Requirements](#7-nonfunctional-requirements)
  
 
 # 1) What is Legacy?
