@@ -50,7 +50,7 @@ The user controls a 2d player character that is able to interact with other char
 ## 2.2) Flow Diagram
 ![](https://github.com/zdayscott/Legacy/blob/Feature_1.1.1/GameplayDiagram.png)
 ## 2.3) Class Diagram
-![](https://github.com/zdayscott/Legacy/blob/master/ClassDiagram.png)
+![](https://github.com/zdayscott/Legacy/blob/master/LegacyClassDiagram.png)
 ## 2.4) Sequence Diagram
 ![](https://github.com/zdayscott/Legacy/blob/master/SequenceDiagram.png)
 # 3) Environment
