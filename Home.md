@@ -6,7 +6,8 @@
 * [2) Gameplay](#2-gameplay)
    * [2.1) Description](#21-description)
    * [2.2) Flow Diagram](#22-sequence-diagram)
-   * [2.3) Wireframe](https://github.com/zdayscott/Legacy/wiki/Wireframe)
+   * [2.3) Class Diagram](#23-class-diagram)
+   * [2.4) Sequence Diagram](#24-sequence-diagram
 * [3) Environment](#3-environment)
    * [3.1) Description](#31-description)
    * [3.2) Use Case Diagram](#32-use-case-diagram)
@@ -48,6 +49,10 @@ Legacy is a 2d action rogue-like dungeon crawling game, where players battle thr
 The user controls a 2d player character that is able to interact with other characters and world elements. The player will navigate through various levels of the game in order to obtain rare weapons, and armor which will allow them to fight stronger enemies and face more difficult challenges on their quest to become the best.
 ## 2.2) Flow Diagram
 ![](https://github.com/zdayscott/Legacy/blob/Feature_1.1.1/GameplayDiagram.png)
+## 2.3) Class Diagram
+![]()
+## 2.4) Sequence Diagram
+![]()
 # 3) Environment
 ## 3.1) Description
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot will prove to be helpful along your journey.
