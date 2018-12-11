@@ -50,9 +50,9 @@ The user controls a 2d player character that is able to interact with other char
 ## 2.2) Flow Diagram
 ![](https://github.com/zdayscott/Legacy/blob/Feature_1.1.1/GameplayDiagram.png)
 ## 2.3) Class Diagram
-![]()
+![](https://github.com/zdayscott/Legacy/blob/master/ClassDiagram.png)
 ## 2.4) Sequence Diagram
-![]()
+![](https://github.com/zdayscott/Legacy/blob/master/SequenceDiagram.png)
 # 3) Environment
 ## 3.1) Description
 The level design of the game will be structured as a tower based level system. Each level is comprised of randomly generated rooms where the player will progress through finding loot, fending off various monsters and surviving the treacherous dungeons. The player will have to navigate through each room until they are met with a formidable foe guarding the door leading to the next level. Defeating this boss is your key into progressing through the game and obtaining advantageous loot will prove to be helpful along your journey.
