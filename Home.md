@@ -7,7 +7,7 @@
    * [2.1) Description](#21-description)
    * [2.2) Flow Diagram](#22-sequence-diagram)
    * [2.3) Class Diagram](#23-class-diagram)
-   * [2.4) Sequence Diagram](#24-sequence-diagram
+   * [2.4) Sequence Diagram](#24-sequence-diagram)
 * [3) Environment](#3-environment)
    * [3.1) Description](#31-description)
    * [3.2) Use Case Diagram](#32-use-case-diagram)
